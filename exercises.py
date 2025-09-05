@@ -116,8 +116,8 @@ class Game:
 
     def play_game(self):
         """Main game loop"""
-        print("Welcome to Tic-Tac-Toe!")
-        print("Shall we play a game?")
+        print("Welcome to Tic-Tac-Toe")
+        print("Want to play?")
         
         while not self.winner and not self.tie:
             self.render()
